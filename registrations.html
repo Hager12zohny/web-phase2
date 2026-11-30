@@ -16,83 +16,18 @@
 
   <div class="page-header">
     <h1>Registration requests</h1>
-    <p>Accept or reject each registration request. A message for the user is required in both cases.</p>
+    <p>Accept or reject each pending request. A message is required when rejecting and optional when accepting.</p>
   </div>
 
-  <div class="request-list">
+  <div id="form-msg" class="form-msg" role="alert"></div>
 
-    <article class="request-card">
-      <div class="request-info">
-        <h3>sara_m wants to join: Web Development Conference</h3>
-        <p class="meta">Event ID: 101 | Received: 2026-10-18 | Status: <span class="badge badge-pending">Pending</span></p>
-      </div>
-      <form action="#" method="post">
-        <div class="form-group">
-          <label for="msg1" class="required">Message to User</label>
-          <textarea id="msg1" name="message1" rows="2" required maxlength="200"
-                    placeholder="Enter reason or instructions (required for both accept and reject)"></textarea>
-        </div>
-        <div class="form-actions">
-          <button type="submit" name="accept" class="btn btn-success">Accept</button>
-          <button type="submit" name="reject" class="btn btn-danger">Reject</button>
-        </div>
-      </form>
-    </article>
+  <p class="result-count" id="result-count"></p>
 
-    <article class="request-card">
-      <div class="request-info">
-        <h3>omar_k wants to join: HTML and CSS Workshop</h3>
-        <p class="meta">Event ID: 102 | Received: 2026-10-19 | Status: <span class="badge badge-pending">Pending</span></p>
-      </div>
-      <form action="#" method="post">
-        <div class="form-group">
-          <label for="msg2" class="required">Message to User</label>
-          <textarea id="msg2" name="message2" rows="2" required maxlength="200"
-                    placeholder="Enter reason or instructions (required for both accept and reject)"></textarea>
-        </div>
-        <div class="form-actions">
-          <button type="submit" name="accept" class="btn btn-success">Accept</button>
-          <button type="submit" name="reject" class="btn btn-danger">Reject</button>
-        </div>
-      </form>
-    </article>
+  <div class="request-list" id="requests"></div>
 
-    <article class="request-card">
-      <div class="request-info">
-        <h3>mona_h wants to join: Student Developers Meetup</h3>
-        <p class="meta">Event ID: 103 | Received: 2026-10-20 | Status: <span class="badge badge-pending">Pending</span></p>
-      </div>
-      <form action="#" method="post">
-        <div class="form-group">
-          <label for="msg3" class="required">Message to User</label>
-          <textarea id="msg3" name="message3" rows="2" required maxlength="200"
-                    placeholder="Enter reason or instructions (required for both accept and reject)"></textarea>
-        </div>
-        <div class="form-actions">
-          <button type="submit" name="accept" class="btn btn-success">Accept</button>
-          <button type="submit" name="reject" class="btn btn-danger">Reject</button>
-        </div>
-      </form>
-    </article>
-  </div>
-
-  <h2 class="section-title">Past Decisions (Sample History)</h2>
-  <div class="request-list">
-    <article class="request-card">
-      <div class="request-info">
-        <h3>ahmed_s &mdash; Web Development Conference</h3>
-        <p class="meta">Status: <span class="badge badge-accepted">Accepted</span></p>
-        <p><strong>Message sent:</strong> Welcome! Your seat has been confirmed.</p>
-      </div>
-    </article>
-
-    <article class="request-card">
-      <div class="request-info">
-        <h3>laila_r &mdash; Student Developers Meetup</h3>
-        <p class="meta">Status: <span class="badge badge-rejected">Rejected</span></p>
-        <p><strong>Message sent:</strong> Sorry, this meetup has reached maximum capacity.</p>
-      </div>
-    </article>
+  <div class="empty-state" id="empty-state" hidden>
+    <h3>No registration requests yet</h3>
+    <p>When users register for your events, their requests will appear here.</p>
   </div>
 
 </main>
@@ -102,5 +37,7 @@
 <script src="js/session.js"></script>
 <script src="js/guard.js"></script>
 <script src="js/navbar.js"></script>
+<script src="js/form-ui.js"></script>
+<script src="js/manage-registrations.js"></script>
 </body>
 </html>
