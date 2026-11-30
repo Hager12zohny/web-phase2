@@ -16,12 +16,11 @@
 
   <div class="form-card">
     <h1>Register for an event</h1>
-    <div class="info-box">
-      <strong>Selected: Web Development Conference</strong><br>
-      15 Nov 2026 &bull; Cairo University &bull; Conference &bull; 200 seats
-    </div>
+    <div class="info-box" id="register-info"></div>
 
-    <form action="myevents.html" method="post">
+    <div id="form-msg" class="form-msg" role="status"></div>
+
+    <form id="register-form" action="#">
       <div class="form-group">
         <label for="fullname" class="required">Full Name</label>
         <input type="text" id="fullname" name="fullname" required minlength="3" placeholder="Enter your full name">
@@ -44,8 +43,8 @@
       </div>
 
       <div class="form-actions">
-        <button type="submit" class="btn">Submit registration</button>
-        <a class="btn btn-outline" href="eventdetails.html">Cancel</a>
+        <button type="submit" class="btn" id="register-submit">Submit registration</button>
+        <a class="btn btn-outline" id="cancel-link" href="events.html">Cancel</a>
       </div>
     </form>
     <p class="form-footer">You can track your registration status in <a href="myevents.html">My Events</a>.</p>
@@ -58,5 +57,8 @@
 <script src="js/session.js"></script>
 <script src="js/guard.js"></script>
 <script src="js/navbar.js"></script>
+<script src="js/form-ui.js"></script>
+<script src="js/event-utils.js"></script>
+<script src="js/register.js"></script>
 </body>
 </html>

@@ -14,26 +14,36 @@
 
 <main class="container">
 
-  <div class="details-box">
-    <div class="details-img img-conference" role="img" aria-label="Conference Event Banner"></div>
-    <h1>Web Development Conference</h1>
-    <p><span class="badge badge-conference">Conference</span></p>
+  <div class="details-box" id="details-missing" hidden>
+    <h1>Event not found</h1>
+    <p>This event does not exist or was deleted.</p>
+    <div class="form-actions">
+      <a class="btn btn-outline" href="events.html">Back to events</a>
+    </div>
+  </div>
+
+  <div class="details-box" id="details-box" hidden>
+    <div class="details-img img-conference" id="details-img" role="img" aria-label="Event banner"></div>
+    <h1 id="details-title"></h1>
+    <p><span class="badge" id="details-badge"></span></p>
 
     <table class="details-table">
-      <tr><th>Event ID</th><td>101</td></tr>
-      <tr><th>Date</th><td>2026-11-15</td></tr>
-      <tr><th>Location</th><td>Cairo University</td></tr>
-      <tr><th>Category</th><td>Conference</td></tr>
-      <tr><th>Number of Seats</th><td>200</td></tr>
+      <tr><th>Event ID</th><td id="details-id"></td></tr>
+      <tr><th>Date</th><td id="details-date"></td></tr>
+      <tr><th>Location</th><td id="details-location"></td></tr>
+      <tr><th>Category</th><td id="details-category"></td></tr>
+      <tr><th>Number of Seats</th><td id="details-seats"></td></tr>
+      <tr><th>Remaining Seats</th><td id="details-remaining"></td></tr>
     </table>
 
     <h2>About this event</h2>
-    <p>A full-day conference about modern web development. Talks cover HTML, CSS, accessibility, and web security. Lunch and an attendance certificate are provided for all attendees.</p>
+    <p id="details-description"></p>
 
     <div class="form-actions">
-      <a class="btn" href="register.html">Register for this event</a>
+      <button type="button" class="btn" id="register-btn">Register for this event</button>
       <a class="btn btn-outline" href="events.html">Back to events</a>
     </div>
+    <p class="muted" id="register-reason" role="status"></p>
   </div>
 
 </main>
@@ -43,5 +53,7 @@
 <script src="js/session.js"></script>
 <script src="js/guard.js"></script>
 <script src="js/navbar.js"></script>
+<script src="js/event-utils.js"></script>
+<script src="js/event-details.js"></script>
 </body>
 </html>
